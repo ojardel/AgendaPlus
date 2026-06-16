@@ -1,0 +1,43 @@
+
+  button {
+    margin-left: auto;
+    display: flex;
+    padding: 10px 20px;
+    background: #440c69;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #555555;
+  }
+   textarea {
+    min-height: 80px;
+    resize: none;
+    width: 500px;
+    height: 200px;
+    
+  }
+
+  label {
+    display: flex;
+    margin-bottom: 5px;
+    font-weight: bold;
+  }
+  h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+  }
+
+  input,
+  select,
+  textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #000;
+    border-radius: 4px;
+    box-sizing: border-box;
+  }

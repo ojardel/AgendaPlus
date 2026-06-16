@@ -1,0 +1,72 @@
+/* Estilos da tela de Configurações */
+
+/* Área principal da tela */
+.configuracoes {
+  flex: 1;
+  padding: 32px 28px;
+  background: #f3f4f6;
+}
+
+/* Cartão branco que agrupa as configurações */
+.card-config {
+  max-width: 600px;
+  margin: 24px auto;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.card-config h2 {
+  margin: 0 0 20px 0;
+  color: #111827;
+}
+
+/* Linha de cada item de configuração: texto à esquerda, botão à direita */
+.config-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Remove a linha separadora do último item */
+.config-item:last-child {
+  border-bottom: none;
+}
+
+/* Área de texto (título + status) */
+.config-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.config-info p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+/* Botão de toggle padrão (desativado) */
+.toggle {
+  padding: 8px 16px;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+  background: #f9fafb;
+  color: #6b7280;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+/* Botão de toggle quando está ativo */
+.toggle.ativo {
+  background: #4f46e5;
+  border-color: #4f46e5;
+  color: #ffffff;
+}

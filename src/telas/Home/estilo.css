@@ -1,0 +1,50 @@
+        .calendar {
+     width: 100%;
+        height: 100%;
+  
+ 
+}
+        /* Calendar header styling */
+        .calendar-header {
+            text-align: center;
+            background-color: #007bff;
+            color: white;
+            padding: 10px;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+
+        /* Days of the week styling */
+        .calendar-days {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            background-color: #007bff;
+            color: white;
+        }
+
+        .calendar-days div {
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        /* Date cells styling */
+        .calendar-dates {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+        }
+
+        .calendar-dates div {
+            padding: 20px;
+            height: 120px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+
+        /* Highlight today */
+        .today {
+            background-color: #ffdd57;
+            font-weight: bold;
+        }
+
+        

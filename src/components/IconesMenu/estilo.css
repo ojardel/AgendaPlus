@@ -1,0 +1,19 @@
+.icones { 
+  display: flex; 
+  position: absolute;
+  margin: auto;
+  top:10px;
+  right:10px;
+} 
+
+.icone-menu { 
+  max-width: 1.7em; 
+  max-height: 1.7em; 
+  margin-right: 0.625em; 
+  cursor: pointer; 
+} 
+
+.icone-li { 
+  display: flex; 
+  margin: 0 auto; 
+}

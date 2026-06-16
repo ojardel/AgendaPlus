@@ -1,0 +1,17 @@
+.logo{
+  max-width: 3.125em;
+  max-height: 3.125em;
+  width: auto;
+  height: auto;
+  margin-right: 0.625em;
+  margin-left: 0.125em;
+}
+
+.app-logo{
+  display: flex;
+  font-size: 1em;
+  align-items: center;
+  padding-top: 10px;
+  
+ 
+}
